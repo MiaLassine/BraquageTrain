@@ -41,13 +41,13 @@ class Program
 
         Random randomNumber = new Random(); //Création d'une variable instanciée pour générer un nombre de coffre aléatoire à chaque boucle
 
-        while (intWagonNumber > 0)
+        while(intWagonNumber > 0)
         {
             wagonCounter++;
             intWagonNumber--;
             randomChestNumber = randomNumber.Next(1, 5);
             Console.WriteLine("------------------------------------------------------------------");
-            while (randomChestNumber > 0)
+            while(randomChestNumber > 0)
         {
             chestCounter++;
             totalChestCounter++;
